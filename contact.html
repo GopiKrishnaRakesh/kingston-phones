@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Express Repair & Visit — Kingston Phones</title>
+  <meta name="description" content="Book an express hardware repair appointment or visit our workshop at 40A, Unit 2, Clarence St, Kingston upon Thames KT1 1NR. Walk-ins welcome." />
+  <link rel="icon" type="image/png" href="./images/kingston_phones_icon.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-logo" aria-label="Kingston Phones Home">
+        <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="nav-logo-img" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./repairs.html" class="nav-link">Repairs & Lab</a></li>
+        <li><a href="./shop.html" class="nav-link">Certified Store</a></li>
+        <li><a href="./about.html" class="nav-link">The Lab</a></li>
+        <li><a href="./contact.html" class="nav-link active">Book & Visit</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+447448931660" class="nav-phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          +44 7448 931660
+        </a>
+        <a href="./contact.html" class="btn btn-primary btn-sm">Book Repair</a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer" role="dialog" aria-modal="true">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <a href="./index.html" class="brand-logo" aria-label="Kingston Phones Home">
+          <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="drawer-logo-img" />
+        </a>
+        <button class="drawer-close-btn" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="./index.html" class="drawer-link">Home <span>→</span></a></li>
+        <li><a href="./repairs.html" class="drawer-link">Repairs & Diagnostics <span>→</span></a></li>
+        <li><a href="./shop.html" class="drawer-link">Certified Store <span>→</span></a></li>
+        <li><a href="./about.html" class="drawer-link">The Hardware Lab <span>→</span></a></li>
+        <li><a href="./contact.html" class="drawer-link active">Book & Visit <span>→</span></a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="./contact.html" class="btn btn-primary" style="width: 100%;">Book Express Repair</a>
+        <a href="https://wa.me/447448931660" target="_blank" class="btn btn-secondary" style="width: 100%;">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Header -->
+    <section class="hero" style="padding-bottom: 2rem;">
+      <div class="container" style="text-align: center; max-width: 840px;">
+        <span class="section-tag">// APPOINTMENTS & KINGSTON UPON THAMES WORKSHOP</span>
+        <h1 class="hero-headline">
+          Book An Express Slot. <span class="text-gradient">Or Just Walk In.</span>
+        </h1>
+        <p class="hero-description" style="margin-inline: auto;">
+          Located on Clarence St in Kingston upon Thames. Average walk-in screen or battery turnarounds take just 30 minutes while you wait.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Contact & Booking Layout -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Left Column: Express Booking Form -->
+          <div class="glass-panel" style="padding: 2.5rem;">
+            <div style="margin-bottom: 2rem;">
+              <span class="section-tag" style="margin-bottom: 0.5rem;">EXPRESS BENCH RESERVATION</span>
+              <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Reserve Your Lab Slot</h2>
+              <p style="font-size: 0.9375rem; color: var(--text-secondary);">Fill in your hardware details below for priority check-in upon arrival.</p>
+            </div>
+
+            <form class="interactive-form">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label" for="device-platform">Device Platform</label>
+                  <select id="device-platform" class="form-select" required>
+                    <option value="iphone">Apple iPhone</option>
+                    <option value="samsung">Samsung Galaxy</option>
+                    <option value="pixel">Google Pixel</option>
+                    <option value="macbook">Apple MacBook</option>
+                    <option value="ipad">Apple iPad / Tablet</option>
+                    <option value="other">Other Flagship</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="device-model">Model Name / Year</label>
+                  <input type="text" id="device-model" class="form-input" placeholder="e.g. 15 Pro Max / S24 Ultra" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="repair-service">Primary Hardware Fault</label>
+                <select id="repair-service" class="form-select" required>
+                  <option value="screen">Screen / OLED Assembly Replacement</option>
+                  <option value="battery">Battery Degradation / Health Service</option>
+                  <option value="microsoldering">Chip-Level Motherboard / No Power</option>
+                  <option value="liquid">Liquid Ingress / Corrosion Clean</option>
+                  <option value="camera">Camera / FaceID / Sensor Issue</option>
+                  <option value="charging">Charging Port / USB-C Failure</option>
+                  <option value="data">Emergency Data Recovery</option>
+                  <option value="general">Comprehensive Hardware Diagnostic</option>
+                </select>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label" for="preferred-date">Preferred Date</label>
+                  <input type="date" id="preferred-date" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="preferred-time">Time Window</label>
+                  <select id="preferred-time" class="form-select" required>
+                    <option value="morning">Morning (09:00 - 12:00)</option>
+                    <option value="afternoon">Afternoon (12:00 - 16:00)</option>
+                    <option value="evening">Late Afternoon / Evening (16:00 - 20:00)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label" for="cust-name">Your Full Name</label>
+                  <input type="text" id="cust-name" class="form-input" placeholder="Alex Morgan" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cust-phone">Phone / WhatsApp</label>
+                  <input type="tel" id="cust-phone" class="form-input" placeholder="07123 456789" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cust-notes">Symptoms / Notes (Optional)</label>
+                <textarea id="cust-notes" class="form-textarea" rows="3" placeholder="Briefly describe what happened (e.g. dropped in water, black screen, reboot loop)..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 0.5rem;">
+                Confirm Express Reservation →
+              </button>
+              <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: 0.75rem;">
+                Zero cancellation fees. Walk-ins are always welcomed without appointment.
+              </p>
+            </form>
+          </div>
+
+          <!-- Right Column: Location & Workshop Details -->
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <div class="workshop-card">
+              <div class="map-placeholder">
+                <div class="map-pin-pulse">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div style="position: absolute; bottom: 0.75rem; left: 1rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-secondary); background: rgba(255, 255, 255, 0.9); padding: 0.3rem 0.75rem; border-radius: 9999px; border: 1px solid rgba(191, 219, 254, 0.9); box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1); font-weight: 600;">
+                  40A, UNIT 2, CLARENCE ST • KINGSTON UPON THAMES KT1 1NR
+                </div>
+              </div>
+
+              <div class="workshop-details">
+                <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">London Workshop & Lab</h3>
+                <ul class="info-list">
+                  <li class="info-row">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <div>
+                      <strong style="color: var(--text-primary); font-size: 0.9375rem; display: block;">Kingston upon Thames Address</strong>
+                      <span style="font-size: 0.875rem; color: var(--text-secondary);">40A, Unit 2, Clarence St, Kingston upon Thames KT1 1NR, United Kingdom</span>
+                    </div>
+                  </li>
+
+                  <li class="info-row">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div>
+                      <strong style="color: var(--text-primary); font-size: 0.9375rem; display: block;">Workshop Operating Hours</strong>
+                      <span style="font-size: 0.875rem; color: var(--text-secondary); display: block;">Monday – Saturday: 09:00 – 20:00</span>
+                      <span style="font-size: 0.875rem; color: var(--text-secondary);">Sunday: 10:00 – 19:00</span>
+                    </div>
+                  </li>
+
+                  <li class="info-row">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                    <div>
+                      <strong style="color: var(--text-primary); font-size: 0.9375rem; display: block;">Local Transport Connections</strong>
+                      <span style="font-size: 0.8125rem; color: var(--text-secondary); display: block;">• Kingston Railway Station (South Western Railway): 3 mins walk</span>
+                      <span style="font-size: 0.8125rem; color: var(--text-secondary); display: block;">• Cromwell Road Bus Station: 4 mins walk</span>
+                      <span style="font-size: 0.8125rem; color: var(--text-secondary);">• Clarence Street Pedestrian Zone: Immediate access</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Fast Contact Cards -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <a href="https://wa.me/447448931660" target="_blank" class="glass-card" style="padding: 1.25rem; text-align: center; text-decoration: none;">
+                <div style="color: #25d366; margin-bottom: 0.35rem;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+                </div>
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--text-primary);">WhatsApp Live</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Avg. reply: 3 mins</div>
+              </a>
+
+              <a href="tel:+447448931660" class="glass-card" style="padding: 1.25rem; text-align: center; text-decoration: none;">
+                <div style="color: var(--accent-primary); margin-bottom: 0.35rem;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--text-primary);">Direct Line</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">+44 7448 931660</div>
+              </a>
+
+              <a href="mailto:Raghavendratumati02@gmail.com" class="glass-card" style="padding: 1.25rem; text-align: center; text-decoration: none; grid-column: 1 / -1;">
+                <div style="color: var(--accent-primary); margin-bottom: 0.35rem;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div style="font-size: 0.875rem; font-weight: 700; color: var(--text-primary);">Email Lab</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">Raghavendratumati02@gmail.com</div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="./index.html" class="brand-logo" style="margin-bottom: 1rem; display: inline-block;">
+          <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="nav-logo-img" style="height: 34px;" />
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); max-width: 320px; line-height: 1.6;">
+          Kingston upon Thames' premier micro-soldering laboratory and certified flagship device center. Built with surgical precision.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Lab Services</h4>
+        <ul class="footer-links">
+          <li><a href="./repairs.html">iPhone Screen Replacement</a></li>
+          <li><a href="./repairs.html">Battery Cell Micro-Welding</a></li>
+          <li><a href="./repairs.html">Chip-Level Microsoldering</a></li>
+          <li><a href="./repairs.html">Liquid Ingress Desoxidation</a></li>
+          <li><a href="./repairs.html">MacBook Logic Board Lab</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./repairs.html">Repairs & Diagnostics</a></li>
+          <li><a href="./shop.html">Certified Store</a></li>
+          <li><a href="./about.html">Inside The Lab</a></li>
+          <li><a href="./contact.html">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit The Lab</h4>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+          40A, Unit 2, Clarence St<br />Kingston upon Thames KT1 1NR, United Kingdom
+        </p>
+        <p style="font-size: 0.8125rem; color: var(--text-muted); font-family: var(--font-mono); margin-bottom: 0.75rem;">
+          Mon – Sat: 09:00 – 20:00<br />
+          Sun: 10:00 – 19:00
+        </p>
+        <p style="font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.7;">
+          <a href="tel:+447448931660" style="color: var(--text-secondary); text-decoration: none;">+44 7448 931660</a><br />
+          <a href="mailto:Raghavendratumati02@gmail.com" style="color: var(--text-secondary); text-decoration: none; word-break: break-all;">Raghavendratumati02@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 Kingston Phones. All rights reserved. Registered in England & Wales.</div>
+      <div style="display: flex; gap: 1.5rem;">
+        <a href="./repairs.html" style="color: var(--text-muted);">Warranty Policy</a>
+        <a href="./about.html" style="color: var(--text-muted);">Lab Standards</a>
+        <a href="./contact.html" style="color: var(--text-muted);">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/447448931660" target="_blank" rel="noopener noreferrer" class="whatsapp-floating-btn" aria-label="WhatsApp Live Chat">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path>
+    </svg>
+  </a>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

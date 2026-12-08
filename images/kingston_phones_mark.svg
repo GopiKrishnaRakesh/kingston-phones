@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <!-- Tech squircle -->
+  <rect x="10" y="10" width="180" height="180" rx="46" fill="#0f172a" />
+  <g transform="translate(18, 18) scale(0.32)">
+    <rect x="110" y="90" width="85" height="332" rx="36" fill="#ffffff" />
+    <circle cx="152.5" cy="140" r="12" fill="#2563eb" />
+    <circle cx="152.5" cy="375" r="12" fill="#94a3b8" />
+    <path d="M230 230 L350 110 C366 94 395 104 395 127 L395 158 C395 171 385 184 375 194 L285 270 Z" fill="#38bdf8" />
+    <path d="M245 260 L368 382 C378 392 388 405 388 418 L388 448 C388 471 358 481 342 465 L230 345 Z" fill="#2563eb" />
+  </g>
+</svg>

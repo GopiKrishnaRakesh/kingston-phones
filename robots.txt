@@ -1,0 +1,9 @@
+# ==============================================================================
+# Kingston Phones — robots.txt
+# ==============================================================================
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://kingstonphones.co.uk/sitemap.xml

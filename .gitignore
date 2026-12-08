@@ -1,0 +1,31 @@
+.DS_Store
+
+# Local deployment bundles & build scripts
+dist/
+kingston-phones-hostinger/
+kingston-phones-hostinger 2/
+kingston-phones-hostinger.zip
+scratch/
+DEPLOYMENT.md
+HOSTINGER_DEPLOYMENT_GUIDE.md
+
+# Legacy Next.js static export leftovers
+_next/
+_not-found/
+_not-found.html
+_not-found.txt
+__next.*.txt
+index.txt
+file.svg
+globe.svg
+next.svg
+vercel.svg
+window.svg
+shop front.jpg
+
+# Raw / unoptimized source images (track only production assets)
+images/*
+!images/optimized/
+!images/cleanroom.jpg
+!images/liquid_glass_ui.jpg
+!images/kingston_phones_*

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hardware Repairs & Lab Diagnostics — Kingston Phones</title>
+  <meta name="description" content="Chip-level microsoldering, PS5 Pro & Switch 2 console repair, OLED display calibration, battery BMS welding, and liquid damage desoxidation in Kingston upon Thames." />
+  <link rel="icon" type="image/png" href="./images/kingston_phones_icon.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-logo" aria-label="Kingston Phones Home">
+        <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="nav-logo-img" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./repairs.html" class="nav-link active">Repairs & Lab</a></li>
+        <li><a href="./shop.html" class="nav-link">Certified Store</a></li>
+        <li><a href="./about.html" class="nav-link">The Lab</a></li>
+        <li><a href="./contact.html" class="nav-link">Book & Visit</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+447448931660" class="nav-phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          +44 7448 931660
+        </a>
+        <a href="./contact.html" class="btn btn-primary btn-sm">Book Repair</a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav-drawer" role="dialog" aria-modal="true">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <a href="./index.html" class="brand-logo" aria-label="Kingston Phones Home">
+          <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="drawer-logo-img" />
+        </a>
+        <button class="drawer-close-btn" aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <ul class="drawer-links">
+        <li><a href="./index.html" class="drawer-link">Home <span>→</span></a></li>
+        <li><a href="./repairs.html" class="drawer-link active">Repairs & Diagnostics <span>→</span></a></li>
+        <li><a href="./shop.html" class="drawer-link">Certified Store <span>→</span></a></li>
+        <li><a href="./about.html" class="drawer-link">The Hardware Lab <span>→</span></a></li>
+        <li><a href="./contact.html" class="drawer-link">Book & Visit <span>→</span></a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a href="./contact.html" class="btn btn-primary" style="width: 100%;">Book Express Repair</a>
+        <a href="https://wa.me/447448931660" target="_blank" class="btn btn-secondary" style="width: 100%;">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Header -->
+    <section class="hero" style="padding-bottom: 2rem;">
+      <div class="container" style="text-align: center; max-width: 840px;">
+        <span class="section-tag">// SURGICAL HARDWARE LAB</span>
+        <h1 class="hero-headline">
+          Precision Repairs For <span class="text-gradient">Every Device & Console</span>
+        </h1>
+        <p class="hero-description" style="margin-inline: auto;">
+          Our cleanroom laboratory handles express module swaps, surgical chip-level motherboard reconstructions, PS5 Pro & gaming console micro-soldering, and foldable screen rebuilds.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Diagnostic Calculator (NO PRICES DISPLAYED) -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="diagnostic-panel">
+          <div class="section-header" style="margin-bottom: 2rem;">
+            <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Interactive Diagnostic Engine</h2>
+            <p style="font-size: 0.9375rem; color: var(--text-secondary);">Select your platform and fault type to see estimated turnaround and instantly enquire with our lab engineers.</p>
+          </div>
+
+          <div style="margin-bottom: 1.75rem;">
+            <label class="form-label">1. SELECT PLATFORM</label>
+            <div class="selection-grid" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));">
+              <button type="button" class="selection-btn selected" data-device-type="iphone">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                <span class="selection-title">Apple iPhone</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="samsung">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                <span class="selection-title">Galaxy & Foldables</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="pixel">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                <span class="selection-title">Google Pixel</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="consoles">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><path d="M15 10v4m-2-2h4"/></svg>
+                <span class="selection-title">PS5 Pro & Consoles</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="handhelds">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="14" height="18" x="5" y="3" rx="2"></rect><circle cx="12" cy="14" r="1.5"></circle><line x1="8" y1="8" x2="16" y2="8"></line></svg>
+                <span class="selection-title">Switch 2 & Handhelds</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="macbook">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg>
+                <span class="selection-title">MacBook Pro / Air</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="spatial">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12a10 10 0 0 1 20 0M6 12a6 6 0 0 1 12 0"/><circle cx="12" cy="12" r="2"/></svg>
+                <span class="selection-title">Vision Pro & Drones</span>
+              </button>
+              <button type="button" class="selection-btn" data-device-type="watches">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="12" height="14" x="6" y="5" rx="3"></rect><path d="M10 5V2h4v3m-4 14v3h4v-3"/></svg>
+                <span class="selection-title">Smartwatch & Ultra</span>
+              </button>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 2rem;">
+            <label class="form-label">2. HARDWARE ISSUE</label>
+            <div class="selection-grid" id="diagnostic-issues-grid">
+              <!-- Populated dynamically by js/main.js -->
+            </div>
+          </div>
+
+          <!-- Diagnostic Result Card (NO PRICES) -->
+          <div class="diagnostic-result-card">
+            <div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-primary); margin-bottom: 0.25rem; font-weight: 700;">LABORATORY DIAGNOSTIC</div>
+              <div class="result-pricing">
+                <span class="price-val" id="diagnostic-price-val" style="font-size: 1.75rem; font-weight: 700;">Enquire for Quote</span>
+                <span style="font-size: 0.8125rem; color: var(--text-muted);">Custom precision quote upon cleanroom inspection • 12mo guarantee</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.8125rem; color: var(--text-secondary);">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+                Estimated Turnaround: <strong id="diagnostic-turnaround-val" style="color: var(--text-primary);">30 mins</strong>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://wa.me/447448931660" id="diagnostic-book-btn" target="_blank" class="btn btn-primary">
+                Enquire via WhatsApp
+              </a>
+              <a href="./contact.html" class="btn btn-secondary">
+                Reserve Lab Slot
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Service Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// SPECIALIZED CAPABILITIES</span>
+          <h2 class="section-title">Diagnostic & <span class="text-gradient">Repair Specializations</span></h2>
+          <p class="section-subtitle">Read how our engineers approach complex device and console faults with surgical tooling.</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          
+          <!-- Category 1: Gaming Consoles (PS5 Pro & Xbox Series X) -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="8" cy="12" r="2"></circle><path d="M15 10v4m-2-2h4"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Next-Gen Gaming Consoles (PS5 Pro, Xbox Series X)</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">HDMI 2.1 4K/120Hz Micro-Soldering • Liquid Metal APU Overhaul • Southbridge IC</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                PlayStation 5 Pro and modern home consoles run extreme thermal cycles. Common failures include stripped HDMI 2.1 trace pads, oxidized APU liquid metal causing instant shutdowns, and faulted Panasonic/MN864739 retimer transmitter ICs. We execute microscopic pad bridging, specialized barrier re-sealing, and factory-spec HDMI replacement under 40x optical magnification.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Same Day / 24 Hours</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Thermal Compound:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Thermal Grizzly Conductonaut</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Handheld Consoles (Switch 2, Steam Deck, ROG Ally) -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="18" x="5" y="3" rx="2"></rect><circle cx="12" cy="14" r="1.5"></circle><line x1="8" y1="8" x2="16" y2="8"></line></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Handheld Consoles & Switch 2 Architecture</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Hall-Effect Electromagnetic Sticks • M92T36 Power IC • OLED Screen Digitizers</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Permanently eradicate joystick drift with our <strong>Hall-Effect magnetic sensor upgrade</strong> for Nintendo Switch, Switch 2, Steam Deck OLED, and ROG Ally. We also diagnose dead-charging faults caused by damaged USB-C CC lines, shorted M92T36 ICs, and replace cracked OLED HDR touch displays with zero housing damage.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">45 Mins - 2 Hours</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Drift Immunity:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Zero Contact Wear Mechanism</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Displays -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Display Assembly & Sensor Reprogramming</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">iPhone 17 / 16 / 15 • Galaxy S26 / S25 • Pixel 10 / 9 Pro</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Modern screens are cryptographically paired to your handset’s logic board. Kingston Phones utilizes specialized hardware EEPROM programmers to read the serialized calibration code from your original display and flash it onto the replacement panel. This preserves <strong>TrueTone</strong>, automatic ambient brightness, 120Hz ProMotion response, and prevents any "Non-genuine display" warning popups.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">25 - 40 Mins</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Glass Scratch Cover:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Oleophobic Coating Incl.</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Foldables & Flexible OLEDs -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Foldable Phone Micro-Hinge & Flexible OLED Rebuild</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Samsung Galaxy Z Fold 7 / Flip • Google Pixel Fold • Honor Magic V</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Foldable phones require specialized precision alignment. In our cleanroom environment, we service damaged flexible inner OLED assemblies, realign multi-gear hinge tracks, replace micro-brushes that prevent dust ingress, and replace inter-board spine ribbon cables that cause black screens on unfolding.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Same Day Service</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Hinge Action:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Factory 180° Flat Calibration</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Batteries -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="16" height="10" rx="2"></rect><line x1="22" y1="11" x2="22" y2="13"></line></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Certified Battery Cell Replacement (BMS Spot-Welding)</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">OEM Battery Management Transfer • 100% Health Setting • Zero Thermal Throttling</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                On newer devices (iPhone 11 through 17 Pro Max), simply replacing the battery triggers a software lock and hides battery health. Our engineers perform <strong>BMS spot-welding</strong>: transfering the original Apple Battery Management System controller to a brand new zero-cycle high-capacity cobalt cell. Your iPhone continues to display 100% maximum capacity.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">25 - 35 Mins</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Replacement</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Health Reported:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">100% In System Settings</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 6: Microsoldering & Motherboards -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Chip-Level Microsoldering & Logic Board Rework</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Sandwich Board Splitting • PMIC • Audio IC • Short Circuit Hunting</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                When an Apple or Samsung store declares your device "unrepairable", it usually means a single micro-capacitor or Power Management IC has shorted to ground. Using infrared thermal imaging and stereo microscopes up to 45x magnification, our master engineers split dual-layer sandwich logic boards, isolate faulted sub-circuits, and reball BGA chips with surgical precision.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Same Day / 24h</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Policy:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">No Fix, No Fee</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Equipment:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Seek Thermal & JBC Soldering</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 7: Liquid Damage & Data Forensics -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Ultrasonic Deoxidation & Raw NAND Data Extraction</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Deionized Chemical Bath • Component Corrosion Treatment • Forensic Data Recovery</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Water ingress creates mineral corrosion bridges across power rails within minutes. We submerge affected boards in high-frequency ultrasonic baths filled with specialized electronics deoxidizing solvents, remove shorted decoupling capacitors, and extract encrypted data directly from NAND flash memory chips.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">2 - 4 Hours</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Success Rate:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">92% Data Salvage Rate</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Confidentiality:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">ISO-27001 Data Compliant</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 8: Spatial Computing & Drone Hardware -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12a10 10 0 0 1 20 0M6 12a6 6 0 0 1 12 0"/><circle cx="12" cy="12" r="2"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Spatial Computing & Drone Hardware Laboratory</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Apple Vision Pro • Meta Quest 3S / Pro • DJI Avata 2 & Mini 4 Pro</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Spatial headsets and advanced aerial drones rely on complex optical sensor arrays, high-speed brushless gimbal motors, and ultra-dense micro-OLED displays. Our cleanroom laboratory replaces cracked curved EyeSight laminated glass, recalibrates millimeter-wave LiDAR and infrared hand-tracking cameras, rewinds DJI 3-axis brushless gimbal pitch motors, and replaces burnt Electronic Speed Controller (ESC) MOSFET boards.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Same Day / 24 Hours</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Optics Calibration:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Sub-Millimeter Laser Jig</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 9: GPU BGA Reballing & Gaming Laptops -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">GPU BGA Reballing & Gaming Laptop Cooling Overhaul</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">RTX 4090 / 5090 Laptops • Alienware • Razer Blade • ASUS ROG Strix</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                High-wattage gaming laptops frequently suffer from cold solder joints beneath discrete GPU silicon and corrupted GDDR6X VRAM banks due to sustained 90°C+ thermal stresses. Utilizing our Martin automated optical rework station, we safely desolder monolithic GPUs, reball with eutectic leaded solder alloys for extreme flex tolerance, resurface copper vapor chambers, and apply industrial Honeywell PTM7950 phase-change thermal material.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">24 - 48 Hours</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Thermal Pad Spec:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">Honeywell PTM7950 Phase-Change</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Guarantee</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 10: Smartwatch Micro-Display & 100m Waterproof Reseal -->
+          <div class="glass-panel" style="padding: 2.25rem;">
+            <div style="display: flex; gap: 1.5rem; flex-direction: column;">
+              <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="service-icon-box" style="margin-bottom: 0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="12" height="14" x="6" y="5" rx="3"></rect><path d="M10 5V2h4v3m-4 14v3h4v-3"/></svg>
+                </div>
+                <div>
+                  <h3 style="font-size: 1.35rem;">Smartwatch Micro-Display & 100m Hydrostatic Reseal</h3>
+                  <p style="font-size: 0.875rem; color: var(--text-muted);">Apple Watch Ultra 3 / 2 / Series • Samsung Galaxy Watch Ultra</p>
+                </div>
+              </div>
+              <p style="color: var(--text-secondary); line-height: 1.7;">
+                Smartwatch screens are exposed to extreme impacts and water pressure. We replace 3000-nit sapphire crystal OLED panels while preserving the delicate optical heart rate sensor and ECG flex circuit. After every teardown, the watch undergoes vacuum drying, precision silicone gasket re-installation, and a dual-stage hydrostatic pressure chamber test ensuring full compliance with EN13319 and 100m water submersion standards.
+              </p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Turnaround:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">45 Mins - 1 Hour</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Pressure Chamber:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">10 ATM / 100m Certified Pass</span></div>
+                <div><strong style="color: var(--text-primary); font-size: 0.875rem;">Warranty:</strong> <span style="color: var(--text-secondary); font-size: 0.875rem;">12 Months Full Cover</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Lab Guarantee Section -->
+    <section class="section" style="background: rgba(241, 245, 249, 0.6); border-top: 1px solid var(--border-subtle); backdrop-filter: blur(12px);">
+      <div class="container" style="text-align: center; max-width: 800px;">
+        <span class="section-tag">// OUR PROMISE</span>
+        <h2 class="section-title">The Kingston Phones <span class="text-gradient">12-Month Hardware Guarantee</span></h2>
+        <p class="section-subtitle" style="margin-bottom: 2.5rem;">
+          Every repair performed at our Kingston upon Thames lab is backed by our comprehensive warranty. If any installed component fails under normal use within 12 months, we replace it free of charge. No debates.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="./contact.html" class="btn btn-primary btn-lg">Book Express Repair</a>
+          <a href="https://wa.me/447448931660" target="_blank" class="btn btn-secondary btn-lg">Ask an Engineer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="./index.html" class="brand-logo" style="margin-bottom: 1rem; display: inline-block;">
+          <img src="./images/kingston_phones_nav_logo.png" alt="Kingston Phones" class="nav-logo-img" style="height: 34px;" />
+        </a>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); max-width: 320px; line-height: 1.6;">
+          Kingston upon Thames' premier micro-soldering laboratory, gaming console specialist, and certified flagship device center. Built with surgical precision.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Lab Services</h4>
+        <ul class="footer-links">
+          <li><a href="./repairs.html">iPhone & Galaxy Screen Replacement</a></li>
+          <li><a href="./repairs.html">PS5 Pro & Switch 2 Console Lab</a></li>
+          <li><a href="./repairs.html">Battery Cell Micro-Welding</a></li>
+          <li><a href="./repairs.html">Chip-Level Microsoldering</a></li>
+          <li><a href="./repairs.html">MacBook Logic Board Lab</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./repairs.html">Repairs & Diagnostics</a></li>
+          <li><a href="./shop.html">Certified Store</a></li>
+          <li><a href="./about.html">Inside The Lab</a></li>
+          <li><a href="./contact.html">Book Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit The Lab</h4>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+          40A, Unit 2, Clarence St<br />Kingston upon Thames KT1 1NR, United Kingdom
+        </p>
+        <p style="font-size: 0.8125rem; color: var(--text-muted); font-family: var(--font-mono); margin-bottom: 0.75rem;">
+          Mon – Sat: 09:00 – 20:00<br />
+          Sun: 10:00 – 19:00
+        </p>
+        <p style="font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.7;">
+          <a href="tel:+447448931660" style="color: var(--text-secondary); text-decoration: none;">+44 7448 931660</a><br />
+          <a href="mailto:Raghavendratumati02@gmail.com" style="color: var(--text-secondary); text-decoration: none; word-break: break-all;">Raghavendratumati02@gmail.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>© 2026 Kingston Phones. All rights reserved. Registered in England & Wales.</div>
+      <div style="display: flex; gap: 1.5rem;">
+        <a href="./repairs.html" style="color: var(--text-muted);">Warranty Policy</a>
+        <a href="./about.html" style="color: var(--text-muted);">Lab Standards</a>
+        <a href="./contact.html" style="color: var(--text-muted);">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/447448931660" target="_blank" rel="noopener noreferrer" class="whatsapp-floating-btn" aria-label="WhatsApp Live Chat">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path>
+    </svg>
+  </a>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
